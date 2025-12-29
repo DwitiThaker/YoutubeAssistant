@@ -1,0 +1,12 @@
+# Python virtual environment
+venv/
+.env/
+env/
+
+# Environment variable files
+*.env
+.envrc
+
+# PyCharm / VSCode environment folders (optional)
+.idea/
+.vscode/
